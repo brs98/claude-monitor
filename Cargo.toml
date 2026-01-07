@@ -2,6 +2,11 @@
 name = "claude_monitor"
 version = "0.1.0"
 edition = "2024"
+description = "TUI for monitoring running Claude Code instances"
+license = "MIT"
+repository = "https://github.com/brs98/claude-monitor"
+keywords = ["cli", "tui", "monitor", "claude"]
+categories = ["command-line-utilities"]
 
 [dependencies]
 color-eyre = "0.6.5"
